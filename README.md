@@ -1,0 +1,7 @@
+# nfc business card
+this repo is the files for my custom nfc business card, made for hack club's advent program!
+# pictures :D
+<img width="1067" height="861" alt="image" src="https://github.com/user-attachments/assets/3f5956b2-414d-46ee-8a05-551df572b4f6" />
+front view
+<img width="1050" height="872" alt="image" src="https://github.com/user-attachments/assets/3718c7f8-52f8-47be-ac18-9e3123e2d1d2" />
+back view
